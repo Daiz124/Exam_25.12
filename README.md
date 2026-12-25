@@ -21,8 +21,8 @@ Accept Current Change - оставить версию файла, который
 
 | # | Шаг цикла | Где выполнять | Отметка | Ссылка / данные |
 |---|-----------|---------------|:------:|-----------------|
-| 1 | Создать issue, Assignee = себя, метка `enhancement` | GitHub → Issues → New issue | ☐ | issue № ____ |
-| 2 | Перенести карточку issue в **In Progress** | GitHub Projects (Board) | ☐ | — |
+| 1 | Создать issue, Assignee = себя, метка `enhancement` | GitHub → Issues → New issue | x | issue №1 |
+| 2 | Перенести карточку issue в **In Progress** | GitHub Projects (Board) | x | https://github.com/users/Daiz124/projects/5 |
 | 3 | Создать ветку `feature/char-counter` из `main` | VS Code (клик по ветке внизу) | ☐ | имя ветки: ____________ |
 | 4 | Написать `charcount.py`, проверить `print(char_count("hello"))` и `print(char_count(""))` | VS Code + Run ▶ | ☐ | имя файла: ____________ |
 | 5 | Stage (`+`), Commit (`✓`, сообщение «feat: add char_count»), Publish Branch | VS Code → Source Control | ☐ | сообщение: ____________ |
