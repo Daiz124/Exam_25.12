@@ -26,8 +26,8 @@ Accept Current Change - оставить версию файла, который
 | 3 | Создать ветку `feature/char-counter` из `main` | VS Code (клик по ветке внизу) | x | имя ветки: feature/char-counter |
 | 4 | Написать `charcount.py`, проверить `print(char_count("hello"))` и `print(char_count(""))` | VS Code + Run ▶ | x | имя файла: charcount.py |
 | 5 | Stage (`+`), Commit (`✓`, сообщение «feat: add char_count»), Publish Branch | VS Code → Source Control | x | сообщение: feat: add char_count |
-| 6 | Pull Request на GitHub с `Closes #N` | GitHub → Compare & pull request | ☐ | PR № ____ |
-| 7 | **Approve** + **Merge pull request** | GitHub → PR | ☐ | кем approved: ____________ |
-| 8 | Карточка в **Done**; переключение на `main` + **Sync Changes** | GitHub Projects + VS Code | ☐ | — |
+| 6 | Pull Request на GitHub с `Closes #N` | GitHub → Compare & pull request | x | PR №2 |
+| 7 | **Approve** + **Merge pull request** | GitHub → PR | x | кем approved: myself (Daiz_124) |
+| 8 | Карточка в **Done**; переключение на `main` + **Sync Changes** | GitHub Projects + VS Code | x | https://github.com/users/Daiz124/projects/5 |
 
 **Проверка преподавателя:** откройте на GitHub вкладку Issues — issue должно быть закрыто автоматически (зелёная метка «Closed»), а карточка — в колонке **Done**. Это подтверждает, что фраза `Closes #N` сработала.
